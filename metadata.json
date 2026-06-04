@@ -1,0 +1,6 @@
+{
+  "name": "Geospatial Resilience & Infrastructure Platform",
+  "description": "GRIP Map is a high-density, mission-critical Geospatial Resilience and Infrastructure Platform for real-time asset monitoring, density analysis, and transmission grid management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
